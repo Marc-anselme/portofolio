@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#111111">
+<title>Marc Anselme – Développeur Full Stack</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">Marc Anselme</div>
+    <ul class="nav-links">
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#work">Portfolio</a></li>
+      <li><a href="#skills">Compétences</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile drawer -->
+<div class="nav-drawer" role="navigation" aria-label="Menu mobile">
+  <ul>
+    <li><a href="#home">Accueil</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#work">Portfolio</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ── HERO ── -->
+<section id="home">
+  <div class="hero-text">
+    <h1>Bonjour, je suis</h1>
+    <h2>Marc Anselme</h2>
+    <span class="tag">Développeur Full Stack</span>
+    <p>Je conçois et développe des applications web performantes, du front-end au back-end, pour donner vie à vos idées.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn btn-dark">Contactez-moi</a>
+      <a href="#work" class="btn btn-outline">Voir mes projets</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>Ce que je fais</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-img">
+          <img src="https://images.pexels.com/photos/11035380/pexels-photo-11035380.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Développement Front-End" loading="lazy">
+        </div>
+        <h3>Développement Front-End</h3>
+        <p>Création d'interfaces modernes, réactives et accessibles avec React, HTML/CSS et JavaScript. Expérience utilisateur fluide sur tous les appareils.</p>
+      </div>
+
+      <div class="service-card" style="transition-delay:.1s">
+        <div class="service-img">
+          <img src="https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Développement Back-End" loading="lazy">
+        </div>
+        <h3>Développement Back-End</h3>
+        <p>Conception d'APIs robustes et de serveurs performants avec Node.js,php, Express et bases de données SQL/NoSQL. Architecture sécurisée et scalable.</p>
+      </div>
+
+      <div class="service-card" style="transition-delay:.2s">
+        <div class="service-img">
+          <img src="https://images.pexels.com/photos/1181354/pexels-photo-1181354.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Solutions Full Stack" loading="lazy">
+        </div>
+        <h3>Solutions Full Stack</h3>
+        <p>Développement complet d'applications web de A à Z — de la base de données à l'interface, déploiement inclus sur des environnements cloud modernes.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="about-inner">
+    <div class="about-photo">
+      <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Marc Anselme – Développeur Full Stack" loading="lazy">
+    </div>
+    <div class="about-content">
+      <h2>À propos de moi</h2>
+      <div class="divider" style="margin:14px 0 24px;"></div>
+      <p>Je suis Marc Anselme, développeur Full Stack passionné avec 2 ans d'expérience. Je conçois des applications web complètes, du front-end interactif au back-end robuste, en apportant des solutions techniques efficaces et adaptées aux besoins de mes clients.</p>
+      <ul class="checklist">
+        <li>2 ans d'expérience en développement Full Stack</li>
+        <li>React, Node.js,php, Express, MongoDB, MySQL</li>
+        <li>Déploiement cloud & intégration d'APIs REST</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ── PORTFOLIO ── -->
+<section id="work">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>Portfolio</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="portfolio-grid">
+
+      <!-- Nova Coffe -->
+      <div class="portfolio-item">
+        <div class="portfolio-browser">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">marc-anselme.github.io/novacoffe/</div>
+          </div>
+          <div class="portfolio-preview">
+            <iframe src="https://marc-anselme.github.io/novacoffe/" title="Nova Coffe" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+            <a href="https://marc-anselme.github.io/novacoffe/" class="portfolio-overlay" target="_blank" rel="noopener">
+              <span class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Voir le site
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-info-left">
+            <h4>Nova Coffe</h4>
+            <p>Site vitrine pour une marque de café premium</p>
+          </div>
+          <div class="portfolio-tags">
+            <span class="ptag">HTML/CSS</span>
+            <span class="ptag">JS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- House Minimal -->
+      <div class="portfolio-item" style="transition-delay:.1s">
+        <div class="portfolio-browser">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">marc-anselme.github.io/houseminimal/</div>
+          </div>
+          <div class="portfolio-preview">
+            <iframe src="https://marc-anselme.github.io/houseminimal/" title="House Minimal" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+            <a href="https://marc-anselme.github.io/houseminimal/" class="portfolio-overlay" target="_blank" rel="noopener">
+              <span class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Voir le site
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-info-left">
+            <h4>House Minimal</h4>
+            <p>Landing page immobilier design minimaliste</p>
+          </div>
+          <div class="portfolio-tags">
+            <span class="ptag">HTML/CSS</span>
+            <span class="ptag">JS</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Aura Water -->
+      <div class="portfolio-item" style="transition-delay:.15s">
+        <div class="portfolio-browser">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">aurawater.vercel.app</div>
+          </div>
+          <div class="portfolio-preview">
+            <iframe src="https://aurawater.vercel.app/" title="Aura Water" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+            <a href="https://aurawater.vercel.app/" class="portfolio-overlay" target="_blank" rel="noopener">
+              <span class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Voir le site
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-info-left">
+            <h4>Aura Water</h4>
+            <p>Site produit pour une marque d'eau premium</p>
+          </div>
+          <div class="portfolio-tags">
+            <span class="ptag">React</span>
+            <span class="ptag">Vercel</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kaare Légance -->
+      <div class="portfolio-item" style="transition-delay:.2s">
+        <div class="portfolio-browser">
+          <div class="browser-bar">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-url">kaarelegance.infinityfreeapp.com</div>
+          </div>
+          <div class="portfolio-preview">
+            <iframe src="https://kaarelegance.infinityfreeapp.com/index.php" title="Kaare Légance" loading="lazy" scrolling="no" tabindex="-1"></iframe>
+            <a href="https://kaarelegance.infinityfreeapp.com/index.php" class="portfolio-overlay" target="_blank" rel="noopener">
+              <span class="overlay-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Voir le site
+              </span>
+            </a>
+          </div>
+        </div>
+        <div class="portfolio-info">
+          <div class="portfolio-info-left">
+            <h4>Kaare Légance</h4>
+            <p>Site e-commerce / boutique mode élégante</p>
+          </div>
+          <div class="portfolio-tags">
+            <span class="ptag">PHP</span>
+            <span class="ptag">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="portfolio-center">
+      <a href="https://github.com/marc-anselme" target="_blank" rel="noopener" class="btn btn-outline">Voir tous mes projets</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── SKILLS ── -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-header">
+      <h2>Mes Compétences</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="skills-category">
+      <h3 class="skills-cat-title">Front-End</h3>
+      <div class="skills-track">
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" loading="lazy"></div>
+          <h4>HTML5</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" loading="lazy"></div>
+          <h4>CSS3</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy"></div>
+          <h4>JavaScript</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy"></div>
+          <h4>React</h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <h3 class="skills-cat-title">Back-End</h3>
+      <div class="skills-track">
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy"></div>
+          <h4>Node.js</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" loading="lazy"></div>
+          <h4>Express</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" loading="lazy"></div>
+          <h4>PHP</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy"></div>
+          <h4>Python</h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-category">
+      <h3 class="skills-cat-title">Base de données</h3>
+      <div class="skills-track">
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy"></div>
+          <h4>MongoDB</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy"></div>
+          <h4>MySQL</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy"></div>
+          <h4>PostgreSQL</h4>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="Oracle" loading="lazy"></div>
+          <h4>Oracle</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact">
+  <div class="contact-wrapper">
+
+    <div class="contact-info">
+      <h2>Contactez-moi</h2>
+      <div class="divider" style="margin:14px 0 24px;"></div>
+      <p>Vous avez un projet en tête ? Une question ? N'hésitez pas à me contacter, je vous répondrai dans les plus brefs délais.</p>
+
+      <div class="contact-details">
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <span class="detail-label">Email</span>
+            <span class="detail-value"><a href="mailto:marcanselme32@gmail.com">marcanselme32@gmail.com</a></span>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.0 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <span class="detail-label">Téléphone</span>
+            <span class="detail-value">+225 0797855862</span>
+          </div>
+        </div>
+        <div class="contact-detail-item">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <span class="detail-label">Localisation</span>
+            <span class="detail-value">Abidjan, Côte d'Ivoire</span>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="contact-form-wrap">
+      <div class="form-group-row">
+        <div class="form-group">
+          <label for="fname">Prénom</label>
+          <input type="text" id="fname" name="fname" placeholder="Votre prénom" autocomplete="given-name">
+        </div>
+        <div class="form-group">
+          <label for="lname">Nom</label>
+          <input type="text" id="lname" name="lname" placeholder="Votre nom" autocomplete="family-name">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="votre@email.com" autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label for="subject">Sujet</label>
+        <input type="text" id="subject" name="subject" placeholder="Sujet de votre message">
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet ou votre demande..."></textarea>
+      </div>
+      <button class="btn-submit" onclick="handleSubmit()">Envoyer le message</button>
+      <div id="form-success" class="form-success" style="display:none;" role="alert">✓ Message envoyé ! Je vous réponds très vite.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="footer-logo">Marc Anselme</span>
+      <span class="footer-tag">Développeur Full Stack</span>
+      <p class="footer-desc">Je construis des applications web modernes, performantes et scalables. Disponible pour des missions freelance.</p>
+    </div>
+
+    <div class="footer-nav-col">
+      <h5 class="footer-col-title">Navigation</h5>
+      <ul>
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#work">Portfolio</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-nav-col">
+      <h5 class="footer-col-title">Contact</h5>
+      <ul>
+        <li><a href="mailto:marcanselme32@gmail.com">marcanselme32@gmail.com</a></li>
+        <li>+225 0797855862</li>
+        <li>Abidjan, Côte d'Ivoire</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Marc Anselme. Tous droits réservés.</span>
+    <span>venez oubien! vous dormez trop sur votre position</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
